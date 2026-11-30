@@ -32,57 +32,52 @@ Total: **410,376** lines of code across **1753** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.7.4` (2026-11-28)
+- **Latest**: `v1.7.6` (2026-11-29)
 - **Last commit**: 2026-11-29
-- **Assets in release**: 24
+- **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 3,393 · **Forks**: 346 · **Open issues**: 58 · **Contributors**: 7
+- **Stars**: 3,394 · **Forks**: 346 · **Open issues**: 58 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 498 · **Open PRs**: 5 · **Closed issues**: 38 · **Open issues**: 20 · **Commits**: 4167
+- **Releases**: 42 · **Merged PRs**: 498 · **Open PRs**: 7 · **Closed issues**: 38 · **Open issues**: 20 · **Commits**: 4168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 13 | 23 | 0 | 6 | 1 | 0 |
-| last60d | 2026-09-30 | 16 | 98 | 1 | 6 | 3 | 0 |
-| 90d | 2026-08-31 | 27 | 283 | 2 | 7 | 4 | 0 |
-| last180d | 2026-06-02 | 40 | 474 | 5 | 9 | 19 | 0 |
-| 360d | 2025-12-04 | 41 | 498 | 5 | 38 | 20 | 0 |
-| last720d | 2024-12-09 | 41 | 498 | 5 | 38 | 20 | 4167 |
+| 30d | 2026-10-31 | 14 | 23 | 2 | 6 | 1 | 263 |
+| last60d | 2026-10-01 | 17 | 93 | 2 | 6 | 3 | 553 |
+| 90d | 2026-09-01 | 28 | 283 | 3 | 7 | 4 | 846 |
+| last180d | 2026-06-03 | 41 | 470 | 7 | 9 | 19 | 3266 |
+| 360d | 2025-12-05 | 42 | 498 | 7 | 38 | 20 | 3657 |
+| last720d | 2024-12-10 | 42 | 498 | 7 | 38 | 20 | 4168 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [Clypra-1.7.4-1.aarch64.rpm](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra-1.7.4-1.aarch64.rpm) | 98.6 MiB | `runtime/rpm/aarch64` |
-| [Clypra-1.7.4-1.aarch64.rpm.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra-1.7.4-1.aarch64.rpm.sig) | 416 B | `other` |
-| [Clypra-1.7.4-1.x86_64.rpm](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra-1.7.4-1.x86_64.rpm) | 102.0 MiB | `runtime/rpm/x86_64` |
-| [Clypra-1.7.4-1.x86_64.rpm.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra-1.7.4-1.x86_64.rpm.sig) | 416 B | `other` |
-| [Clypra_1.7.4_aarch64.app.tar.gz](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_aarch64.app.tar.gz) | 79.3 MiB | `native/linux/arm64` |
-| [Clypra_1.7.4_aarch64.app.tar.gz.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_aarch64.app.tar.gz.sig) | 404 B | `other` |
-| [Clypra_1.7.4_aarch64.AppImage](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_aarch64.AppImage) | 159.4 MiB | `other` |
-| [Clypra_1.7.4_aarch64.AppImage.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_aarch64.AppImage.sig) | 420 B | `other` |
-| [Clypra_1.7.4_aarch64.dmg](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_aarch64.dmg) | 77.0 MiB | `other` |
-| [Clypra_1.7.4_amd64.AppImage](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_amd64.AppImage) | 167.4 MiB | `other` |
-| [Clypra_1.7.4_amd64.AppImage.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_amd64.AppImage.sig) | 416 B | `other` |
-| [Clypra_1.7.4_amd64.deb](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_amd64.deb) | 102.1 MiB | `runtime/deb/amd64` |
-| [Clypra_1.7.4_amd64.deb.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_amd64.deb.sig) | 412 B | `other` |
-| [Clypra_1.7.4_arm64.deb](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_arm64.deb) | 98.6 MiB | `runtime/deb/arm64` |
-| [Clypra_1.7.4_arm64.deb.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_arm64.deb.sig) | 412 B | `other` |
-| [Clypra_1.7.4_x64-setup.exe](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_x64-setup.exe) | 69.3 MiB | `other` |
-| [Clypra_1.7.4_x64-setup.exe.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_x64-setup.exe.sig) | 416 B | `other` |
-| [Clypra_1.7.4_x64.app.tar.gz](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_x64.app.tar.gz) | 86.3 MiB | `native/unknown` |
-| [Clypra_1.7.4_x64.app.tar.gz.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_x64.app.tar.gz.sig) | 404 B | `other` |
-| [Clypra_1.7.4_x64.dmg](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_x64.dmg) | 85.2 MiB | `other` |
-| [Clypra_1.7.4_x64_en-US.msi](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_x64_en-US.msi) | 91.1 MiB | `other` |
-| [Clypra_1.7.4_x64_en-US.msi.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/Clypra_1.7.4_x64_en-US.msi.sig) | 416 B | `other` |
-| [latest.json](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/latest.json) | 8.6 KiB | `other` |
-| [updater.json](https://github.com/AIEraDev/Clypra/releases/download/v1.7.4/updater.json) | 8.6 KiB | `other` |
+| [Clypra-1.7.6-1.aarch64.rpm](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra-1.7.6-1.aarch64.rpm) | 99.8 MiB | `runtime/rpm/aarch64` |
+| [Clypra-1.7.6-1.aarch64.rpm.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra-1.7.6-1.aarch64.rpm.sig) | 436 B | `other` |
+| [Clypra-1.7.6-1.x86_64.rpm](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra-1.7.6-1.x86_64.rpm) | 103.1 MiB | `runtime/rpm/x86_64` |
+| [Clypra-1.7.6-1.x86_64.rpm.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra-1.7.6-1.x86_64.rpm.sig) | 432 B | `other` |
+| [Clypra_1.7.6_aarch64.app.tar.gz](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_aarch64.app.tar.gz) | 79.9 MiB | `native/linux/arm64` |
+| [Clypra_1.7.6_aarch64.app.tar.gz.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_aarch64.app.tar.gz.sig) | 424 B | `other` |
+| [Clypra_1.7.6_aarch64.AppImage](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_aarch64.AppImage) | 163.0 MiB | `other` |
+| [Clypra_1.7.6_aarch64.AppImage.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_aarch64.AppImage.sig) | 440 B | `other` |
+| [Clypra_1.7.6_aarch64.dmg](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_aarch64.dmg) | 77.6 MiB | `other` |
+| [Clypra_1.7.6_amd64.AppImage](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_amd64.AppImage) | 168.5 MiB | `other` |
+| [Clypra_1.7.6_amd64.AppImage.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_amd64.AppImage.sig) | 436 B | `other` |
+| [Clypra_1.7.6_amd64.deb](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_amd64.deb) | 103.1 MiB | `runtime/deb/amd64` |
+| [Clypra_1.7.6_amd64.deb.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_amd64.deb.sig) | 428 B | `other` |
+| [Clypra_1.7.6_arm64.deb](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_arm64.deb) | 99.8 MiB | `runtime/deb/arm64` |
+| [Clypra_1.7.6_arm64.deb.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_arm64.deb.sig) | 428 B | `other` |
+| [Clypra_1.7.6_x64.app.tar.gz](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_x64.app.tar.gz) | 86.5 MiB | `native/unknown` |
+| [Clypra_1.7.6_x64.app.tar.gz.sig](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_x64.app.tar.gz.sig) | 424 B | `other` |
+| [Clypra_1.7.6_x64.dmg](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/Clypra_1.7.6_x64.dmg) | 85.4 MiB | `other` |
+| [latest.json](https://github.com/AIEraDev/Clypra/releases/download/v1.7.6/latest.json) | 6.9 KiB | `other` |
 
 ## Improve this data
 
@@ -93,4 +88,4 @@ Install metadata for Clypra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:10:52Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:15:29Z._
