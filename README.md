@@ -14,15 +14,15 @@ x install Clypra
 
 ## Code insight
 
-Total: **422,864** lines of code across **1831** files in the top 5 languages.
+Total: **425,172** lines of code across **1846** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 194,473 | 24,317 | 26,325 | 1035 |
-| Rust | 102,084 | 4,402 | 10,907 | 352 |
-| Tsx | 76,332 | 4,154 | 7,142 | 294 |
-| Json | 22,187 | 0 | 4 | 68 |
-| JavaScript | 15,627 | 1,026 | 1,586 | 82 |
+| TypeScript | 195,813 | 24,378 | 26,475 | 1046 |
+| Rust | 102,363 | 4,406 | 10,925 | 352 |
+| Tsx | 76,488 | 4,153 | 7,148 | 295 |
+| Json | 22,403 | 0 | 4 | 68 |
+| JavaScript | 15,944 | 1,046 | 1,614 | 85 |
 
 ## Source
 
@@ -42,18 +42,18 @@ Total: **422,864** lines of code across **1831** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 522 · **Open PRs**: 5 · **Closed issues**: 38 · **Open issues**: 20 · **Commits**: 4215
+- **Releases**: 51 · **Merged PRs**: 523 · **Open PRs**: 5 · **Closed issues**: 38 · **Open issues**: 20 · **Commits**: 4242
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 22 | 40 | 0 | 5 | 0 | 201 |
-| last60d | 2026-10-14 | 23 | 66 | 0 | 6 | 2 | 441 |
-| 90d | 2026-09-14 | 33 | 278 | 1 | 7 | 4 | 778 |
-| last180d | 2026-06-16 | 50 | 469 | 4 | 9 | 10 | 3147 |
-| 360d | 2025-12-18 | 51 | 522 | 5 | 38 | 20 | 3699 |
-| last720d | 2024-12-23 | 51 | 522 | 5 | 38 | 20 | 4215 |
+| 30d | 2026-11-14 | 21 | 38 | 0 | 5 | 0 | 227 |
+| last60d | 2026-10-15 | 23 | 67 | 0 | 6 | 2 | 467 |
+| 90d | 2026-09-15 | 33 | 278 | 1 | 7 | 4 | 804 |
+| last180d | 2026-06-17 | 50 | 468 | 4 | 9 | 10 | 3173 |
+| 360d | 2025-12-19 | 51 | 523 | 5 | 38 | 20 | 3725 |
+| last720d | 2024-12-24 | 51 | 523 | 5 | 38 | 20 | 4242 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for Clypra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:06:55Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:24:28Z._
