@@ -14,15 +14,15 @@ x install Clypra
 
 ## Code insight
 
-Total: **436,373** lines of code across **1899** files in the top 5 languages.
+Total: **428,512** lines of code across **1882** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 201,498 | 24,687 | 26,985 | 1078 |
-| Rust | 103,481 | 4,419 | 10,998 | 355 |
-| Tsx | 79,901 | 4,039 | 7,380 | 313 |
-| Json | 23,375 | 0 | 4 | 68 |
-| JavaScript | 15,944 | 1,046 | 1,614 | 85 |
+| TypeScript | 193,403 | 23,984 | 26,285 | 1059 |
+| Rust | 104,335 | 4,456 | 11,061 | 354 |
+| Tsx | 79,695 | 4,062 | 7,462 | 319 |
+| Json | 23,823 | 0 | 4 | 68 |
+| JavaScript | 15,053 | 991 | 1,520 | 82 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **436,373** lines of code across **1899** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.9.3` (2026-12-11)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 3,419 · **Forks**: 352 · **Open issues**: 58 · **Contributors**: 8
+- **Stars**: 3,419 · **Forks**: 353 · **Open issues**: 58 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 528 · **Open PRs**: 5 · **Closed issues**: 38 · **Open issues**: 20 · **Commits**: 4247
+- **Releases**: 51 · **Merged PRs**: 530 · **Open PRs**: 5 · **Closed issues**: 38 · **Open issues**: 20 · **Commits**: 4249
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 19 | 39 | 0 | 5 | 0 | 232 |
-| last60d | 2026-10-17 | 23 | 63 | 0 | 6 | 2 | 472 |
-| 90d | 2026-09-17 | 33 | 274 | 1 | 6 | 4 | 809 |
-| last180d | 2026-06-19 | 50 | 462 | 3 | 9 | 10 | 3178 |
-| 360d | 2025-12-21 | 51 | 528 | 5 | 38 | 20 | 3730 |
-| last720d | 2024-12-26 | 51 | 528 | 5 | 38 | 20 | 4247 |
+| 30d | 2026-11-17 | 19 | 41 | 0 | 5 | 0 | 234 |
+| last60d | 2026-10-18 | 23 | 59 | 0 | 6 | 2 | 474 |
+| 90d | 2026-09-18 | 33 | 270 | 1 | 6 | 4 | 811 |
+| last180d | 2026-06-20 | 50 | 454 | 3 | 9 | 10 | 3180 |
+| 360d | 2025-12-22 | 51 | 530 | 5 | 38 | 20 | 3732 |
+| last720d | 2024-12-27 | 51 | 530 | 5 | 38 | 20 | 4249 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for Clypra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:27:27Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T20:32:13Z._
