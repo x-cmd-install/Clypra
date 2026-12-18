@@ -48,12 +48,12 @@ Total: **428,512** lines of code across **1882** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 19 | 41 | 0 | 5 | 0 | 234 |
-| last60d | 2026-10-18 | 23 | 59 | 0 | 6 | 2 | 474 |
-| 90d | 2026-09-18 | 33 | 270 | 1 | 6 | 4 | 811 |
-| last180d | 2026-06-20 | 50 | 454 | 3 | 9 | 10 | 3180 |
-| 360d | 2025-12-22 | 51 | 530 | 5 | 38 | 20 | 3732 |
-| last720d | 2024-12-27 | 51 | 530 | 5 | 38 | 20 | 4249 |
+| 30d | 2026-11-18 | 18 | 41 | 0 | 5 | 0 | 234 |
+| last60d | 2026-10-19 | 23 | 57 | 0 | 6 | 2 | 474 |
+| 90d | 2026-09-19 | 33 | 254 | 1 | 6 | 4 | 811 |
+| last180d | 2026-06-21 | 50 | 452 | 3 | 9 | 10 | 3180 |
+| 360d | 2025-12-23 | 51 | 530 | 5 | 38 | 20 | 3732 |
+| last720d | 2024-12-28 | 51 | 530 | 5 | 38 | 20 | 4249 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for Clypra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T20:32:13Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:04:19Z._
