@@ -38,7 +38,7 @@ Total: **431,735** lines of code across **1891** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,419 · **Forks**: 354 · **Open issues**: 58 · **Contributors**: 9
+- **Stars**: 3,420 · **Forks**: 354 · **Open issues**: 58 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **431,735** lines of code across **1891** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 18 | 45 | 0 | 5 | 0 | 237 |
-| last60d | 2026-10-20 | 23 | 60 | 0 | 6 | 2 | 477 |
-| 90d | 2026-09-20 | 32 | 249 | 1 | 6 | 4 | 814 |
-| last180d | 2026-06-22 | 50 | 452 | 3 | 9 | 10 | 3183 |
-| 360d | 2025-12-24 | 51 | 534 | 5 | 38 | 20 | 3735 |
-| last720d | 2024-12-29 | 51 | 534 | 5 | 38 | 20 | 4252 |
+| 30d | 2026-11-20 | 18 | 44 | 0 | 5 | 0 | 237 |
+| last60d | 2026-10-21 | 23 | 60 | 0 | 6 | 2 | 477 |
+| 90d | 2026-09-21 | 32 | 238 | 1 | 6 | 4 | 814 |
+| last180d | 2026-06-23 | 50 | 451 | 3 | 9 | 10 | 3183 |
+| 360d | 2025-12-25 | 51 | 534 | 5 | 38 | 20 | 3735 |
+| last720d | 2024-12-30 | 51 | 534 | 5 | 38 | 20 | 4252 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for Clypra lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:23:01Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:04:50Z._
