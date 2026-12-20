@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 83968089,
       "digest": "sha256:8c3296d6e308507df306dd8246d0e492e62c90f2e1d990dce2f21865b18dc4f9",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-12-11T21:28:38Z",
       "updated_at": "2026-12-11T21:28:41Z",
       "browser_download_url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/Clypra_1.9.3_aarch64.app.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 176683512,
       "digest": "sha256:cca75916d09ecb7ac582c029753d9957bbdbe47305c820dd1e8d21d2fcaf68a0",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-11T21:19:27Z",
       "updated_at": "2026-12-11T21:19:34Z",
       "browser_download_url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/Clypra_1.9.3_amd64.AppImage"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 72790717,
       "digest": "sha256:56fc63d2d29a5b3dd0086bb84d922d96ac3a68fee8f1b5de0eff3526f17db570",
-      "download_count": 156,
+      "download_count": 179,
       "created_at": "2026-12-11T21:22:26Z",
       "updated_at": "2026-12-11T21:22:30Z",
       "browser_download_url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/Clypra_1.9.3_x64-setup.exe"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 90861200,
       "digest": "sha256:b319781bbcffb1e85c929618044385d135ea10f8adaee88aea5136dc9b153290",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-11T21:54:28Z",
       "updated_at": "2026-12-11T21:54:32Z",
       "browser_download_url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/Clypra_1.9.3_x64.app.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 95731712,
       "digest": "sha256:b2810029a17ca06a39fba16936678fa3d3c60a331c7a9cf1a069339e82666420",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-12-11T21:22:21Z",
       "updated_at": "2026-12-11T21:22:25Z",
       "browser_download_url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/Clypra_1.9.3_x64_en-US.msi"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 9100,
       "digest": "sha256:0df52d502703d952e3d04891218e92c829ec008f66ed728f01cd302e94976643",
-      "download_count": 591,
+      "download_count": 661,
       "created_at": "2026-12-11T23:53:49Z",
       "updated_at": "2026-12-11T23:53:50Z",
       "browser_download_url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/latest.json"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 9100,
       "digest": "sha256:0df52d502703d952e3d04891218e92c829ec008f66ed728f01cd302e94976643",
-      "download_count": 10,
+      "download_count": 14,
       "created_at": "2026-12-11T23:53:49Z",
       "updated_at": "2026-12-11T23:53:49Z",
       "browser_download_url": "https://github.com/AIEraDev/Clypra/releases/download/v1.9.3/updater.json"
