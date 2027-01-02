@@ -2,20 +2,20 @@ about:
   description: "A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native rendering, and a frame-accurate timeline — all free and open source under MIT."
   license: MIT
   homepage: https://clypra.abdulkabirmusa.com
-  head: 5165d90
+  head: 51ab7ec
   archived: false
   latestVersion: "mobile-v0.1.0"
   latestRelease: "mobile-v0.1.0"
   latestPrerelease: "w1a-volunteer-v1"
-  collectedAt: 2027-01-01T08:07:13Z
+  collectedAt: 2027-01-02T07:23:21Z
 timeline:
   created: 2026-04-26
-  lastCommit: 2026-12-30
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-30
   lastRelease: 2026-12-30
   lastPrerelease: 2026-11-27
 popularity:
-  star: 3419
+  star: 3420
   watcher: 10
   fork: 356
   release: 53
@@ -23,145 +23,145 @@ popularity:
   pullRequest: 575
   issue: 58
 language:
-  TypeScript: 12641934
-  Rust: 5656478
-  Kotlin: 2003456
-  Swift: 1628275
-  HTML: 1530274
-  JavaScript: 967783
-  Java: 180255
-  WGSL: 176927
-  Shell: 86083
-  CSS: 49122
+  TypeScript: 13129620
+  Rust: 5744478
+  Kotlin: 2085262
+  Swift: 1712539
+  HTML: 1546487
+  JavaScript: 985805
+  WGSL: 181836
+  Java: 178961
+  Shell: 86338
+  CSS: 60513
   PowerShell: 31779
   Python: 31105
   C: 30691
-totalBytes: 25014162
+totalBytes: 25805414
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 11
-    mergedPR: 54
+    mergedPR: 52
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 507
+    commit: 572
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 25
     mergedPR: 80
     openPR: 0
     closedIssue: 6
     openIssue: 1
-    commit: 793
+    commit: 858
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 27
-    mergedPR: 134
+    mergedPR: 125
     openPR: 0
     closedIssue: 6
     openIssue: 3
-    commit: 1086
+    commit: 1151
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 52
     mergedPR: 467
     openPR: 3
     closedIssue: 9
     openIssue: 8
-    commit: 3482
+    commit: 3547
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 53
     mergedPR: 557
     openPR: 5
     closedIssue: 38
     openIssue: 20
-    commit: 4180
+    commit: 4245
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 53
     mergedPR: 557
     openPR: 5
     closedIssue: 38
     openIssue: 20
-    commit: 4700
+    commit: 4766
 total:
   release: 53
   mergedPR: 557
   openPR: 5
   closedIssue: 38
   openIssue: 20
-  commit: 4700
+  commit: 4766
 ---
 path: /home/runner/.x-repo/github.com/AIEraDev/Clypra
-collectedAt: 2027-01-01T08:07:22Z
+collectedAt: 2027-01-02T07:23:30Z
 loc:
   TypeScript:
-    code: 218236
-    comments: 25566
-    blanks: 28318
-    files: 1189
+    code: 226603
+    comments: 25799
+    blanks: 28692
+    files: 1242
   Rust:
-    code: 130314
-    comments: 4942
-    blanks: 12643
-    files: 405
+    code: 132139
+    comments: 4960
+    blanks: 12729
+    files: 406
   Tsx:
-    code: 92952
-    comments: 4425
-    blanks: 8234
-    files: 360
+    code: 94296
+    comments: 4433
+    blanks: 8307
+    files: 371
   Json:
-    code: 67086
+    code: 74730
     comments: 0
     blanks: 4
-    files: 89
+    files: 104
   Kotlin:
-    code: 38465
-    comments: 978
-    blanks: 1863
-    files: 76
+    code: 39911
+    comments: 1030
+    blanks: 1938
+    files: 79
   Swift:
-    code: 30604
-    comments: 744
-    blanks: 1962
-    files: 73
+    code: 32055
+    comments: 774
+    blanks: 2027
+    files: 72
   JavaScript:
-    code: 22631
-    comments: 1136
-    blanks: 1968
-    files: 120
+    code: 23362
+    comments: 1153
+    blanks: 1980
+    files: 124
   Yaml:
-    code: 6296
+    code: 5849
     comments: 0
-    blanks: 1525
+    blanks: 1395
     files: 3
   Java:
-    code: 3845
-    comments: 57
-    blanks: 374
-    files: 14
+    code: 3818
+    comments: 46
+    blanks: 363
+    files: 11
   WGSL:
-    code: 2997
-    comments: 553
-    blanks: 439
-    files: 20
+    code: 3079
+    comments: 572
+    blanks: 448
+    files: 21
   Sh:
-    code: 1878
-    comments: 390
-    blanks: 307
-    files: 30
-  Xml:
-    code: 1811
-    comments: 9
-    blanks: 25
-    files: 91
+    code: 1777
+    comments: 271
+    blanks: 281
+    files: 29
   Css:
-    code: 1360
+    code: 1600
     comments: 95
-    blanks: 114
-    files: 5
+    blanks: 143
+    files: 6
+  Xml:
+    code: 1521
+    comments: 6
+    blanks: 13
+    files: 81
   PowerShell:
     code: 693
     comments: 41
@@ -188,46 +188,31 @@ loc:
     blanks: 57
     files: 11
   Html:
-    code: 133
+    code: 178
     comments: 14
     blanks: 6
-    files: 7
-  Batch:
-    code: 73
-    comments: 0
-    blanks: 21
-    files: 1
-  Prolog:
-    code: 18
-    comments: 0
-    blanks: 3
-    files: 1
+    files: 10
   Svg:
     code: 10
     comments: 0
     blanks: 0
     files: 1
-  XcodeConfig:
-    code: 1
-    comments: 0
-    blanks: 0
-    files: 1
   Markdown:
     code: 0
-    comments: 16964
-    blanks: 4862
-    files: 167
+    comments: 18199
+    blanks: 5170
+    files: 170
   Text:
     code: 0
     comments: 8
     blanks: 0
     files: 1
 total:
-  code: 622495
-  comments: 62540
-  blanks: 63804
-  files: 2686
+  code: 645036
+  comments: 64055
+  blanks: 64653
+  files: 2763
 ---
 
 ---
-{"id":503797783,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOSNE5Gs4eB1gX","tag_name":"mobile-v0.1.0","target_commitish":"master","name":"Clypra Mobile v0.1.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T10:18:34Z","updated_at":"2026-12-30T21:24:43Z","published_at":"2026-12-30T10:59:35Z","assets":[{"id":974160786,"node_id":"RA_kwDOSNE5Gs46EIOS","name":"clypra-android-0.1.0.aab","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":75879858,"digest":"sha256:564c753f95e7643ef1948f488ee41c15f2e3cc9dae2f500a61b7a74666a66c98","download_count":2,"created_at":"2026-12-30T21:24:28Z","updated_at":"2026-12-30T21:24:31Z"},{"id":974160792,"node_id":"RA_kwDOSNE5Gs46EIOY","name":"clypra-android-0.1.0.apk","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.android.package-archive","state":"uploaded","size":79203134,"digest":"sha256:527b412315e193fcf79769ea41b460cb6fd06cfca4d7a7d4ab63a3a21f3f49a7","download_count":21,"created_at":"2026-12-30T21:24:28Z","updated_at":"2026-12-30T21:24:43Z"},{"id":974160793,"node_id":"RA_kwDOSNE5Gs46EIOZ","name":"mobile-latest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":594,"digest":"sha256:15e261d2ff1db21895dd0bf60e53386644f99247837889839ae9a05c1d797f4a","download_count":28,"created_at":"2026-12-30T21:24:28Z","updated_at":"2026-12-30T21:24:28Z"}],"body":"Clypra Mobile v0.1.0 (internal testing)","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":1,"eyes":0}}
+{"id":503797783,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOSNE5Gs4eB1gX","tag_name":"mobile-v0.1.0","target_commitish":"master","name":"Clypra Mobile v0.1.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T10:18:34Z","updated_at":"2026-12-30T21:24:43Z","published_at":"2026-12-30T10:59:35Z","assets":[{"id":974160786,"node_id":"RA_kwDOSNE5Gs46EIOS","name":"clypra-android-0.1.0.aab","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":75879858,"digest":"sha256:564c753f95e7643ef1948f488ee41c15f2e3cc9dae2f500a61b7a74666a66c98","download_count":5,"created_at":"2026-12-30T21:24:28Z","updated_at":"2026-12-30T21:24:31Z"},{"id":974160792,"node_id":"RA_kwDOSNE5Gs46EIOY","name":"clypra-android-0.1.0.apk","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.android.package-archive","state":"uploaded","size":79203134,"digest":"sha256:527b412315e193fcf79769ea41b460cb6fd06cfca4d7a7d4ab63a3a21f3f49a7","download_count":38,"created_at":"2026-12-30T21:24:28Z","updated_at":"2026-12-30T21:24:43Z"},{"id":974160793,"node_id":"RA_kwDOSNE5Gs46EIOZ","name":"mobile-latest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":594,"digest":"sha256:15e261d2ff1db21895dd0bf60e53386644f99247837889839ae9a05c1d797f4a","download_count":90,"created_at":"2026-12-30T21:24:28Z","updated_at":"2026-12-30T21:24:28Z"}],"body":"Clypra Mobile v0.1.0 (internal testing)","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":1,"eyes":0}}
